@@ -1,5 +1,6 @@
 {
-  "source_base_path": "C:/Users/kaarl/Documents/GitHub/CSharp-ChaCha20-NetStandard/docs",
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
+  "source_base_path": "/home/omistaja/chacha20/CSharp-ChaCha20-NetStandard/docs",
   "xrefmap": "xrefmap.yml",
   "files": [
     {
@@ -10,7 +11,11 @@
           "relative_path": "api/CSChaCha20.ChaCha20.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CSChaCha20.ChaCha20",
+      "Summary": "<p sourcefile=\"api/CSChaCha20.ChaCha20.yml\" sourcestartlinenumber=\"1\">Class for ChaCha20 encryption / decryption</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -20,7 +25,11 @@
           "relative_path": "api/CSChaCha20.SimdMode.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CSChaCha20.SimdMode",
+      "Summary": "<p sourcefile=\"api/CSChaCha20.SimdMode.yml\" sourcestartlinenumber=\"1\">Chosen SIMD mode</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -30,7 +39,11 @@
           "relative_path": "api/CSChaCha20.Util.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CSChaCha20.Util",
+      "Summary": "<p sourcefile=\"api/CSChaCha20.Util.yml\" sourcestartlinenumber=\"1\">Utilities that are used during compression</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -40,7 +53,11 @@
           "relative_path": "api/CSChaCha20.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CSChaCha20",
+      "Summary": null
     },
     {
       "type": "Conceptual",
