@@ -1,5 +1,6 @@
 {
-  "source_base_path": "C:/Users/kaarl/Documents/GitHub/CSharp-AES-CTR-NetStandard/docs",
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
+  "source_base_path": "/home/omistaja/aes/CSharp-AES-CTR-NetStandard/docs",
   "xrefmap": "xrefmap.yml",
   "files": [
     {
@@ -10,7 +11,11 @@
           "relative_path": "api/CS_AES_CTR.AES_CTR.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CS_AES_CTR.AES_CTR",
+      "Summary": "<p sourcefile=\"api/CS_AES_CTR.AES_CTR.yml\" sourcestartlinenumber=\"1\">Class that can be used for AES CTR encryption / decryption</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -20,7 +25,11 @@
           "relative_path": "api/CS_AES_CTR.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CS_AES_CTR",
+      "Summary": null
     },
     {
       "type": "Conceptual",
