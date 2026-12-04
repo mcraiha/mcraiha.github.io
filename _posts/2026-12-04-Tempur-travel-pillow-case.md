@@ -6,7 +6,7 @@ categories: Tempur travel pillow case Muji
 ---
 # Tempur Original Travel Pillow case replacement
 
-If you have **Tempur Original Travel Pillow** and you happen to break the grey travel case (or you lose it), it is impossilbe to the spare part, because Tempur does not sell you one.
+If you have **Tempur Original Travel Pillow** and you happen to break the grey travel case (or you lose it), it is impossible to get a spare part, because Tempur does not sell you one. They will try to sell you a completely new pillow.
 
 ![Travel case]({{ site.url }}/images/tempur_original_travel_case.jpg "Travel case")  
 
