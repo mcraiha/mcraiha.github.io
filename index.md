@@ -21,7 +21,7 @@ This page is index for some of the coding/computer/pop culture related content I
 &nbsp;
 
 #### Latest update of this index
-14th of Feb 2026
+4th of Dec 2026
 
 #### Contact
 mc 📧 raiha.rocks
